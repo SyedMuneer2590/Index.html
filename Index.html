@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(to right,#f7971e,#ffd200);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    color:white;
+    text-align:center;
+}
+.box{
+    max-width:90%;
+}
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#f7971e;
+    cursor:pointer;
+    transition:0.3s;
+}
+button:hover{
+    transform:scale(1.1);
+}
+h1{
+    font-size:36px;
+}
+p{
+    font-size:19px;
+    line-height:1.6;
+}
+</style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h1>Ek baat share karu? 🌟</h1>
+    <button onclick="next()">Haan</button>
+</div>
+
+<script>
+function next(){
+    document.getElementById("content").innerHTML = `
+    <p>
+    Dosti sirf ek rishta nahi,<br>
+    ye ek promise hai 💛<br><br>
+    Promise ki hum hamesha sath rahenge,<br>
+    aur chhoti si khushiyon me bhi saath milke muskurayenge.
+    </p>
+    <br>
+    <button onclick="next2()">Aage</button>
+    `;
+}
+
+function next2(){
+    document.getElementById("content").innerHTML = `
+    <p>
+    Kabhi doori ho ya chhoti si misunderstanding,<br>
+    humari dosti ko koi tod nahi sakta.<br><br>
+    Ye wada hai, hamesha ek dusre ka saath, ek dusre ki khushi me shamil rehna 💫
+    </p>
+    <br>
+    <button onclick="final()">Last</button>
+    `;
+}
+
+function final(){
+    document.getElementById("content").innerHTML = `
+    <h1>🎉 Happy New Year 🎉</h1>
+    <p>
+    Best Friend ✨<br><br>
+    Naya saal ho, nayi khushiyan ho,<br>
+    aur hamari dosti hamesha qaim rahe 💛
+    </p>
+    `;
+}
+</script>
+
+</body>
+</html>
